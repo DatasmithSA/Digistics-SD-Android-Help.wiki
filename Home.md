@@ -1,3 +1,3 @@
-![](images/digistics_logo_128.png)
+![](images/white_truck_icon.png)
 
 ### Digistics Store Delivery Mobile Help Pages.
