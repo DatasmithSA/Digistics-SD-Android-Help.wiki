@@ -1,1 +1,1 @@
-![](images/white_truck_icon.png) ### Digistics Store Delivery Mobile Help Pages.
+### Digistics Store Delivery Mobile Help Pages ![](images/white_truck_icon.png)
