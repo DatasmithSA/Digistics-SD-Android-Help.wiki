@@ -1,4 +1,4 @@
-### Digistics Store Delivery Mobile App Help ![](images/Logos/white_truck_icon_64.png)
+### Digistics Store Delivery Mobile App Help
 
 ![](images/Logos/digistics_logo_512.png) ![](images/Logos/white_truck_icon_128.png)
 
