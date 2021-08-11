@@ -1,5 +1,7 @@
 ![](images/Logos/digistics_logo_512.png) ![](images/Logos/white_truck_icon_128.png)
 
+**The following screens are presented in the Store Delivery mobile app:**
+
 * Main Menu
 * Operator Login
 * Map
