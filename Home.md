@@ -6,6 +6,7 @@ This repository provides documentation to help drivers use the Store Delivery Mo
 The Store Delivery app is used by drivers to the deliver stock to stores.
 
 **Store Delivery process flow:**
+
 ![](images/Diagrams/StoreDeliveryProcessFlow.png)
 
 **The mobile app offers the following features:**
