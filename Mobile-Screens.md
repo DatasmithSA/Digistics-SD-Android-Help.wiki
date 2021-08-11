@@ -15,7 +15,7 @@
 * Map for Trip
 * Invoices for Store
   - Invoice Details
-* Invoice Status
+  - Invoice Status
   - Equipment Returns
   - Invoice Missing Items
   - Invoice Rejected Items
