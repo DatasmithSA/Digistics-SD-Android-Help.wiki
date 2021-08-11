@@ -11,14 +11,17 @@ This section provides help documentation for all screens in the Store Delivery M
 * Trips for Operator
   - Trip Details
 * Stores for Trip
+  - Store Details
 * Map for Trip
-* Invoice for Store
+* Invoices for Store
+  - Invoice Details
 * Trolleys for Invoice
+  - Trolley Details
 * QIP
 * Items for Trolley
-* Trolley Item Details
-* Trolley Item Picture
-* Trolley Item Confirm Discrepancy
+  - Trolley Item Details
+    - Trolley Item Picture
+    - Trolley Item Confirm Discrepancy
 * Invoice Status
 * Equipment Returns
 * Invoice Missing Items
