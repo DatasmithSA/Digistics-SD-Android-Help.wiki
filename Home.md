@@ -13,3 +13,7 @@ The Store Delivery app is used by drivers to the deliver stock to stores and pro
 * Equipment returns can be recorded e.g. number of lugs, trolleys etc.
 * Receiver's signature and details can be captured after the delivery has been completed.
 * EPOD (Electronic Proof of Delivery) document is emailed upon signature capture.
+
+This Wiki provides documentation to help drivers use the Store Delivery Mobile App.
+
+[Home](Home)
