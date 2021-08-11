@@ -1,6 +1,6 @@
 ### Digistics Store Delivery Mobile App Help ![](images/Logos/white_truck_icon_64.png)
 
-![](images/Logos/digistics_logo_512.png)
+![](images/Logos/digistics_logo_512.png) ![](images/Logos/white_truck_icon.png)
 
 This repository provides documentation to help drivers use the Store Delivery Mobile App.
 The Store Delivery app is used by drivers to the deliver stock to stores and provides the following features.
