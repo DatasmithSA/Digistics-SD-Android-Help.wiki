@@ -2,6 +2,7 @@
 
 ![](images/digistics_logo_512.png)
 
+This repository provides documentation to help drivers use the Store Delivery Mobile App.
 The Store Delivery app is used by drivers to the deliver stock to stores and provides the following features.
 
 * Downloading, uploading and managing trip data assigned to a driver i.e. stores, invoices, trolleys, items.
@@ -13,5 +14,3 @@ The Store Delivery app is used by drivers to the deliver stock to stores and pro
 * Equipment returns can be recorded e.g. number of lugs, trolleys etc.
 * Receiver's signature and details can be captured after the delivery has been completed.
 * EPOD (Electronic Proof of Delivery) document is emailed upon signature capture.
-
-This repository provides documentation to help drivers use the Store Delivery Mobile App.
