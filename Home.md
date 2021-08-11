@@ -5,7 +5,7 @@
 This repository provides documentation to help drivers use the Store Delivery Mobile App.
 The Store Delivery app is used by drivers to the deliver stock to stores.
 
-The following features are available:
+**The following features are available:**
 
 * Downloading, uploading and managing trip data assigned to a driver i.e. stores, invoices, trolleys, items.
 * Turn-by-turn navigation to each delivery stopover (store) as well as location tracking.
