@@ -5,11 +5,7 @@
 This repository provides documentation to help drivers use the Store Delivery Mobile App.
 The Store Delivery app is used by drivers to the deliver stock to stores.
 
-**Store Delivery process flow:**
-
-![](images/Diagrams/StoreDeliveryProcessFlow.png)
-
-**The mobile app offers the following features:**
+**Features of the Store Delivery Mobile App:**
 
 * Downloading, uploading and managing trip data assigned to a driver i.e. stores, invoices, trolleys, items.
 * Turn-by-turn navigation to each delivery stopover (store) as well as location tracking.
@@ -20,3 +16,7 @@ The Store Delivery app is used by drivers to the deliver stock to stores.
 * Equipment returns can be recorded e.g. number of lugs, trolleys etc.
 * Receiver's signature and details can be captured after the delivery has been completed.
 * EPOD (Electronic Proof of Delivery) document is emailed upon signature capture.
+
+**Store Delivery process flow:**
+
+![](images/Diagrams/StoreDeliveryProcessFlow.png)
