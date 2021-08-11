@@ -9,6 +9,7 @@ This section provides help documentation for all screens in the Store Delivery M
 * Settings
 * Device Info
 * Trips for Operator
+  - Trip Details
 * Stores for Trip
 * Map for Trip
 * Invoice for Store
