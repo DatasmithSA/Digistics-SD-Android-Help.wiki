@@ -1,6 +1,6 @@
 ![](images/Logos/digistics_logo_512.png) ![](images/Logos/white_truck_icon_128.png)
 
-The Mobile Screen Flow Chart below shows all of the screens in the mobile app and navigation between them:
+The Mobile Screen Flow Chart below shows all of the screens in the mobile app and navigating between them:
 
 ![](images/Diagrams/Digistics-SD-Mobile-Screens-Flow-Chart.png)
 
