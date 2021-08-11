@@ -1,10 +1,10 @@
 ![](images/Logos/digistics_logo_512.png) ![](images/Logos/white_truck_icon_128.png)
 
-The Mobile Screen Flow Chart below shows all of the screens in the mobile app and navigating between them:
+**Mobile Screen Flow Chart:** the chart below depicts all of the screens in the mobile app and navigating between them:
 
 ![](images/Diagrams/Digistics-SD-Mobile-Screens-Flow-Chart.png)
 
-**The following screens are presented in the Store Delivery mobile app:**
+**Mobile Screens:** below is a description of each screen.
 
 * Main Menu
 * Operator Login
