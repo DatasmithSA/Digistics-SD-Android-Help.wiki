@@ -1,0 +1,1 @@
+This section provides help documentation for all screens in the Store Delivery Mobile App.
