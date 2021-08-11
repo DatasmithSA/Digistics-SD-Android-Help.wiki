@@ -1,5 +1,3 @@
-### Digistics Store Delivery Mobile Help ![](images/white_truck_icon_64.png)
-
 ![](images/Logos/white_truck_icon_128.png)
 
 This section provides help documentation for all screens in the Store Delivery Mobile App.
