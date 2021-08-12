@@ -1,5 +1,3 @@
-### Digistics Store Delivery Mobile App Help
-
 ![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_96.png)
 
 The Store Delivery mobile app is used by delivery drivers when delivering stock to stores. It enables drivers to view stores to be delivered to, provides turn-by-turn navigation to those stores and enables drivers to view invoices (delivery notes) and record item quantities that were delivered. Additional information can also be captured, such as the receiver's details, their signature as well as pictures of items.
