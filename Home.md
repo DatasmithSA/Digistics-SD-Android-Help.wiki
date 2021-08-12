@@ -23,9 +23,9 @@ The Store Delivery app is used by drivers to the deliver stock to stores.
 
 **Mobile Screens:** below is a description of each screen.
 
-* Main Menu: This is the initial screen the the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options for the user, such as: viewing a Map centred on their current location, viewing their operator profile, device information, viewing and configuring settings and beginning the delivery process.
-  - Operator Login
-  - Map
+* **Main Menu**: This is the initial screen the the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options for the user, such as: viewing a Map centred on their current location, viewing their operator profile, device information, viewing and configuring settings and beginning the delivery process.
+  - **Operator Login**
+  - **Map**
   - Operator Profile
   - Settings
   - Device Info
