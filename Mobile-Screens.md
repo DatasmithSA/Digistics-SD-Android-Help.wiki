@@ -7,8 +7,8 @@
 **Mobile Screens:** below is a description of each screen.
 
 * **Main Menu**: This is the initial screen that the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options to the user, such logging and out, viewing and browsing a Map, viewing their own operator profile, device information, configuring settings and beginning the delivery process.
-  - **Operator Login** this screen allows the driver to login using their operator credentials.
-  - **Map** viewing and browsing a map centered on their current GPS location.
+  - **Operator Login** allows the driver to login using their operator credentials.
+  - **Map** enables the driver to see where they are currently located on the map, browse nearby locations and view current traffic conditions.
   - **Operator Profile** viewing the currently logged in operator profile and permissions they have been assigned.
   - **Settings** viewing and configuring application settings.
   - **Device Info** viewing device information, such as serial number, Android SDK version etc.
