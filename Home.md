@@ -23,28 +23,28 @@ The Store Delivery app is used by drivers to the deliver stock to stores.
 
 **Mobile Screens:** below is a description of each screen.
 
-* **Main Menu**: This is the initial screen the the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options for the user, such as: viewing a Map centred on their current location, viewing their operator profile, device information, viewing and configuring settings and beginning the delivery process.
-  - **Operator Login**
-  - **Map**
-  - **Operator Profile**
-  - **Settings**
-  - **Device Info**
-  - **Trips for Operator**
-    - **Trip Details**
-  - **Stores for Trip**
-    - **Store Details**
-  - **Map for Trip**
-  - **Invoices for Store**
-    - **Invoice Details**
-    - **Invoice Status**
-    - **Equipment Returns**
-    - **Invoice Missing Items**
-    - **Invoice Rejected Items**
-    - **Invoice Signature**
-  - **Trolleys for Invoice**
-    - **Trolley Details**
-  - **QIP**
-  - **Items for Trolley**
-    - **Trolley Item Details**
-      - **Trolley Item Picture**
-      - **Trolley Item Confirm Discrepancy**
+* **Main Menu**: This is the initial screen the the user is presented with. Depending on whether the Operator is currently logged in or not, the Main Menu provides several options to the user, such logging and out, viewing and browsing a Map, viewing their own operator profile, device information, configuring settings and beginning the delivery process.
+  - **Operator Login** this screen allows the driver to login using their operator credentials.
+  - **Map** viewing and browsing a map centered on their current GPS location.
+  - **Operator Profile** viewing the currently logged in operator profile and permissions they have been assigned.
+  - **Settings** viewing and configuring application settings.
+  - **Device Info** viewing device information, such as serial number, Android SDK version etc.
+  - **Trips for Operator** viewing, starting (downloading) and stopping (uploading) trips that have been assigned to the currently logged in operator.
+    - **Trip Details** additional fields and information about a selected trip.
+  - **Stores for Trip** displays all the stores for the currently started (downloaded) trip.
+    - **Store Details** additional fields and information about a selected store.
+  - **Map for Trip** a map showing the stores for the trip plotted on the map, as well providing turn-by-turn navigation to drive to each store.
+  - **Invoices for Store** displays all the invoices for selected store.
+    - **Invoice Details** additional fields and information about a selected invoice.
+    - **Invoice Status** allows the driver (operator) to set the final status of an invoice e.g. Accepted, Rejected, Partially Accepted.
+    - **Equipment Returns** allows the driver (operator) to enter the quantity of equipment being returned.
+    - **Invoice Missing Items** displays a list of all the items on an invoice that are missing based on the delivered quantities that have been set for those items on the item details screen during the delivery.
+    - **Invoice Rejected Items** displays a list of all the items on an on invoice that have been rejected due to a QIP rejection or individual items that have been rejected on the item details screen during the delivery.
+    - **Invoice Signature** enables the driver (operator) to capture the receiver's name and contact details, their signature as well as allowing the receiver to accept the disclaimer.
+  - **Trolleys for Invoice** displays all the trolleys for a selected invoice.
+    - **Trolley Details** additional fields and information about a selected trolley.
+  - **QIP** enables the driver (operator) to perform and enter details about the QIP inspection process e.g. selecting frozen/chill items, recording their temperature and whether or not the those items and the category (frozen/chill) of items are being accepted, rejected, or partially accepted.
+  - **Items for Trolley** displays a list of items in a selected trolley.
+    - **Trolley Item Details** additional fields and information about a selected trolley item as well as allowing the driver (operator) to edit the delivered quantity for an item, a reason code for any quantity discrepancy as well as ability to take a picture of a damaged item for example.
+      - **Trolley Item Picture** enables the driver (operator) to take a picture of a damaged item.
+      - **Trolley Item Confirm Discrepancy** if the driver (operator) entered a delivered quantity different than the expected quantity, the driver is taken to this screen to confirm this discrepancy.
