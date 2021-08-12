@@ -12,6 +12,8 @@ This is the initial screen that the user is presented with. Depending on whether
   - **About**: opens the about help page with information about the Store Delivery Mobile App.
   - **Exit**: closes the Store Delivery Mobile App.
 
+![](images/Screenshots/MainScreens/01_2_MainMenu-LoggedOut.png)
+
 * **Logged In**: if an operator (driver) is logged in, the following menu items are available:
   - **Delivery**: begins the delivery process by opening the Trips for Operator screen which downloads and displays all the Trip headers that are assigned to the operator.
   - **Map**: opens the map screen which enables the driver to see where they are currently located on the map, browse nearby locations and view current traffic conditions.
@@ -21,7 +23,5 @@ This is the initial screen that the user is presented with. Depending on whether
   - **Delete Database**: deletes the database on the device with all its data. This is equivalent of logging off an operator. _Authorization will be required ff there is no operator logged in or if the current operator does not have the required permissions. Authorization can be only granted by an operator with the Supervisor role set on the server._
   - **About**: opens the about help page with information about the Store Delivery Mobile App.
   - **Exit**: closes the Store Delivery Mobile App.
-
-![](images/Screenshots/MainScreens/01_2_MainMenu-LoggedOut.png)
 
 ![](images/Screenshots/MainScreens/01_1_MainMenuLoggedIn.png)
