@@ -1,6 +1,6 @@
 ### Digistics Store Delivery Mobile App Help
 
-![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_128.png)
+![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_64.png)
 
 These help pages provide drivers with documentation for using the Store Delivery Mobile App.
 The Store Delivery app is used by drivers to the deliver stock to stores.
