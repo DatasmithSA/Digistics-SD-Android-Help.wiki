@@ -18,7 +18,7 @@ The Store Delivery mobile app is used by delivery drivers when delivering stock 
 
 ![](images/Diagrams/StoreDeliveryProcessFlow-Large.png)
 
-**Mobile Screen Flow Chart:** the chart below depicts the process flow in the mobile app with all of the screens and navigating between them:
+**Mobile Screen Flow Chart:** the chart below depicts the process flow in the mobile app with all of the screens and navigating between them.
 
 ![](images/Diagrams/Digistics-SD-Mobile-Screens-Flow-Chart.png)
 
