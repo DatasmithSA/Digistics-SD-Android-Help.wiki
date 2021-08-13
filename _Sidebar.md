@@ -9,3 +9,4 @@
     - [Operator Profile](Operator-Profile)
     - [Settings](Settings)
     - [Device Info](Device-Info)
+    - [Authorization](Authorization)
