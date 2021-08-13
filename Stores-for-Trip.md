@@ -8,6 +8,6 @@ This screen allows for viewing Stores for a selected Trip. The screen is opened 
 
 ![](images/Screenshots/MainScreens/11_1_StoresForTrip.png)
 
-Store for which the delivery has been completed and all the invoices have been signed, will be flagged as delivered and signed.
+Stores for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a store has been updated the "Updated" column shows as "Info".
 
 ![](images/Screenshots/MainScreens/11_2_StoresForTripOneSigned.png)
