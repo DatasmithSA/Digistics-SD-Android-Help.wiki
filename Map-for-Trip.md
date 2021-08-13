@@ -1,6 +1,6 @@
 ![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_96.png)
 
-This screen provides a map showing the device's current position, the site (warehouse) and all of the stores' locations as waypoints on the map.
+This screen provides a map showing the device's current position, the site (warehouse) and all of the stores' locations as waypoints on the map. The store waypoints are shown as blue markers on the map. Green circles around the store waypoint markers indicate the geo-fences based on the configured Geo-fence radius set in the application settings e.g. 500m.
 
 ![](images/Screenshots/MainScreens/12_1_MapForTrip.png)
 
@@ -21,4 +21,8 @@ This screen provides a map showing the device's current position, the site (ware
 * **Voice directed turn-by-turn navigation** while driving the navigator provides turn-by-turn instructions via TTS (Text-To-Speech) voice prompts.
 
 ![](images/Screenshots/MainScreens/12_4_MapNavigatingToStore.png)
+
+Upon entering the geo-fence of the store stopover, the navigation will automatically pause and bring up the store's pop-up allowing the operator (driver) to begin the delivery for there store by clicking the Deliver button which will go on to opening the Invoices for Store screen.
+
+![](images/Screenshots/MainScreens/12_6_MapStoreReached.png)
 
