@@ -7,3 +7,7 @@ This screen allows for viewing Stores for a selected Trip. The screen is opened 
 **Drive**: the delivery process begins when clicking on the Drive button to open the Map for Trip screen that provide the turn-by-turn navigation.
 
 ![](images/Screenshots/MainScreens/11_1_StoresForTrip.png)
+
+
+
+![](images/Screenshots/MainScreens/11_2_StoresForTripOneSigned.png)
