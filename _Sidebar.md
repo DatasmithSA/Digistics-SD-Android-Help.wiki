@@ -12,3 +12,4 @@
     - [Authorization](Authorization)
     - [Trips for Operator](Trips-for-Operator)
       - [Trip Details](Trip-Details)
+      - [Stores for Trip](Stores-for-Trip)
