@@ -10,6 +10,10 @@ An operator can only work on one Trip at a time. To start working with a trip, t
 
 ![](images/Screenshots/MainScreens/08_2_TripDownloading.png)
 
-Once the trip has been downloaded, all other trips on the list will disappear and only the currently started trip will be shown. The previous start button alongside the trip will be replaced by a Stop button.
+Once the trip has been downloaded, all other trips on the list will disappear and only the currently started trip will be shown. The previous start button next to the trip name will be replaced by a Stop button.
 
 ![](images/Screenshots/MainScreens/08_3_TripDownloaded.png)
+
+Clicking the Stop button next to the trip name will upload the trip data back to the server i.e. updating the server with the changes made during the delivery process. Once the trip has been uploaded to the server the available trips assigned to the operator will be refreshed allowing the driver to start another trip.
+
+![](images/Screenshots/MainScreens/08_4_TripUploading.png)
