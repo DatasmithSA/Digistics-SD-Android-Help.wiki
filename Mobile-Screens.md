@@ -12,6 +12,7 @@
   - **Operator Profile** viewing the currently logged in operator profile and permissions they have been assigned.
   - **Settings** viewing and configuring application settings.
   - **Device Info** viewing device information, such as serial number, Android SDK version etc.
+  - **Authorization**: screen presented to the operator if they don't have access to a certain feature. In such a case the an operator with a Supervisor role is required to enter their credentials in order for the application to continue to the required step e.g. accessing the application settings.
   - **Trips for Operator** viewing, starting (downloading) and stopping (uploading) trips that have been assigned to the currently logged in operator.
     - **Trip Details** additional fields and information about a selected trip.
     - **Stores for Trip** displays all the stores for the currently started (downloaded) trip.
