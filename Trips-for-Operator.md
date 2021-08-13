@@ -14,6 +14,8 @@ Once the trip has been downloaded, all other trips on the list will disappear an
 
 ![](images/Screenshots/MainScreens/08_3_TripDownloaded.png)
 
-Clicking the Stop button next to the trip name will upload the trip data back to the server i.e. updating the server with the changes made during the delivery process. Once the trip has been uploaded to the server the available trips assigned to the operator will be refreshed allowing the driver to start another trip.
+Clicking the Stop button next to the trip name will upload the trip data back to the server i.e. updating the server with the changes made during the delivery process.
 
 ![](images/Screenshots/MainScreens/08_4_TripUploading.png)
+
+Once the trip has been uploaded to the server the available trips assigned to the operator will be refreshed allowing the driver to start another trip.
