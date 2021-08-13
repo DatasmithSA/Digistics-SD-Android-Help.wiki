@@ -8,9 +8,11 @@ This screen provides a map showing the device's current position, the site (ware
 
 ![](images/Screenshots/MainScreens/12_2_MapRouteCalculated.png)
 
-**Store Selection**: a store can be selected by their selecting it from the drop-down list or by clicking the store's waypoint marker on the map. This will open a pop-up with the store's details and a Deliver button allowing the operator (driver) to start the delivery at the selected store.
+**Store Selection**: a store can be selected by their selecting it from the drop-down list or by clicking the store's waypoint marker on the map. This will open a pop-up with the store's details and a Deliver button allowing the operator (driver) to start the delivery at the selected store. The map will also automatically zoom into the map tab the store's waypoint marker.
 
 ![](images/Screenshots/MainScreens/12_3_MapStoreSelected.png)
 
-**Navigation**: 
+**Navigation**: voice guided turn-by-turn navigation can be started by clicking the Start Navigation button after the route is calculated. Once navigation has been started there will buttons available to either Pause or Stop Navigation. Clicking the Pause button will temporarily pause the navigation and the operator will be provided with a Resume Navigation button to resume the navigation. Stopping the navigation will reset the navigator, allowing for the navigation to be restarted from the original location.
+
+![](images/Screenshots/MainScreens/12_4_MapNavigatingToStore.png)
 
