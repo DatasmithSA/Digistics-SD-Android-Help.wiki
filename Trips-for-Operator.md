@@ -10,7 +10,7 @@ When first opening this screen, the trip (headers are downloaded and shown for a
 
 ![](images/Screenshots/MainScreens/08_2_TripDownloading.png)
 
-Once the trip has been downloaded, all other trips on the list will disappear and only the currently started trip will be shown. The previous start button next to the trip name will be replaced by a Stop button.
+Once the trip has been downloaded, all other trips on the list will disappear and only the currently started trip will be shown. The previous Start button next to the trip name will be replaced by a Stop button.
 
 ![](images/Screenshots/MainScreens/08_3_TripDownloaded.png)
 
