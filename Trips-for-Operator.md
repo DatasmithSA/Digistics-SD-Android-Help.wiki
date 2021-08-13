@@ -17,6 +17,8 @@ Once the trip has been downloaded, all other trips on the list will disappear an
 
 **Details**: clicking the Details button on a trip will open the Trip Details screen showing additional information about the trip.
 
+**Opening a Trip**: to open a started trip and therefore start working on it, the operator must click the trip row in the list. This will open the Stores for Trip screen.
+
 **Stopping a Trip**: clicking the Stop button next to the trip name will upload the trip data back to the server i.e. updating the server with the changes made during the delivery process.
 
 ![](images/Screenshots/MainScreens/08_4_TripUploading.png)
