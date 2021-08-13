@@ -2,4 +2,4 @@
 
 
 
-![](images/Screenshots/MainScreen/11_1_StoresForTrip.png)
+![](images/Screenshots/MainScreens/11_1_StoresForTrip.png)
