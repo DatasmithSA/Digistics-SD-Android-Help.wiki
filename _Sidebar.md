@@ -10,3 +10,4 @@
     - [Settings](Settings)
     - [Device Info](Device-Info)
     - [Authorization](Authorization)
+    - [Trips for Operator](Trips-for-Operator)
