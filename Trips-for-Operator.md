@@ -6,6 +6,8 @@ When first opening this screen, the trip (headers are downloaded and shown for a
 
 ![](images/Screenshots/MainScreens/08_1_TripsForOperator.png)
 
+Clicking the Details button on a trip will open the Trip Details screen showing additional information about the trip.
+
 An operator can only work on one Trip at a time. To start working with a trip, the operator must click "Start" button next to the trip name. The this point the trip will babe downloaded from the server including all of its data, such as stores, invoices trolleys and items.
 
 ![](images/Screenshots/MainScreens/08_2_TripDownloading.png)
