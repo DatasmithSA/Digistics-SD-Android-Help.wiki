@@ -8,3 +8,5 @@ This screen provides a map showing the device's current position, the site (ware
 
 ![](images/Screenshots/MainScreens/12_2_MapRouteCalculated.png)
 
+**Store Selection**: a store can be selected by their selecting it from the drop-down list or by clicking the store's waypoint marker on the map. This will open a pop-up with the store's details and a Deliver button allowing the operator (driver) to start the delivery at the selected store.
+
