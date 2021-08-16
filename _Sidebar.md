@@ -15,3 +15,4 @@
       - [Stores for Trip](Stores-for-Trip)
         - [Store Details](Store-Details)
         - [Map for Trip](Map-for-Trip)
+          - [Invoices for Store](Invoices-for-Store)
