@@ -4,4 +4,4 @@ When opening a trolley from the Trolleys for Invoice screen, the app checks whet
 
 
 
-![](images/Screenshots/EntityDetailsScreens/15_1_QIPIncomplete.png)
+![](images/Screenshots/MainScreens/15_1_QIPIncomplete.png)
