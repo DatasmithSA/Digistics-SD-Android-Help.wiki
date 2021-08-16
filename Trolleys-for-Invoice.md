@@ -6,4 +6,6 @@ This screen allows for viewing trolleys for a selected Invoice. The screen is op
 
 ![](images/Screenshots/MainScreens/14_1_TrolleysForInvoice.png)
 
-Invoices for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a invoice has been updated the "Updated" column shows as "Info" to that indicate information has been updated on the record.
+Trolleys for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a trolley has been updated the "Updated" column shows as "Info" to indicate that information has been updated on the record.
+
+![](images/Screenshots/MainScreens/14_3_TrolleysForInvoiceCompleted.png)
