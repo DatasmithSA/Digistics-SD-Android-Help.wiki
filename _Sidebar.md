@@ -21,3 +21,4 @@
     - [Trolley Details](Trolley-Details)
   - [QIP Inspection](QIP-Inspection)
   - [Items for Trolley](Items-for-Trolley)
+    - [Item Details](Item-Details)
