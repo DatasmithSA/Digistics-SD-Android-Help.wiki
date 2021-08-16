@@ -16,7 +16,7 @@ The following information needs to be captured during the QIP Inspection:
   - **Accept**: the option should only be selected if the receiver accepts all of the items of the given category (frozen/chill) on the invoice.
   - **Reject**: this option should only be selected if the receiver rejects all of the items of the given category (frozen/chill) on the invoice. When rejecting, an additional text box appears that requires the operator to enter  a reason for the rejection. The operator cannot continue without providing a reason.
   - **Partial Accept**: the receiver could reject a single item due to its temperature being too high (failing QIP test), but may accept the rest of the frozen/chill items. The Partially Accepted option should be selected in this case.
-* **Save**: the operator can press the Save button to save the details that have been entered on the screen related to the QIP Inspection. After the details have been saved, the app will continue to the Items for Trolley allowing thee driver to enter details about the quantities delivered for each item in the trolley.
+* **Save**: the operator can press the Save button to save the details that have been entered on the screen related to the QIP Inspection. After the details have been saved, the app will continue to the Items for Trolley screen allowing the driver to enter details about the quantities being delivered for each item in the trolley.
 
 The screenshot below shows the QIP Inspection screen when opening the first chill trolley on an invoice, requiring the operator to perform the QIP inspection for chill items on the invoice.
 
