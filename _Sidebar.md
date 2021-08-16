@@ -14,3 +14,4 @@
       - [Trip Details](Trip-Details)
       - [Stores for Trip](Stores-for-Trip)
         - [Store Details](Store-Details)
+        - [Map for Trip](Map-for-Trip)
