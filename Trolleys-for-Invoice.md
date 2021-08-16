@@ -1,6 +1,6 @@
 ![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_96.png)
 
-This screen allows for viewing trolleys for a selected Invoice. The screen is opened from the Invoices for Store screen when clicking on an Invoice row. The each trolley row in the list also shows the quantity of items to be delivered for each trolley as well as the number of items that have been delivered out of the total e.g. 5/20 delivered.
+This screen allows for viewing trolleys for a selected Invoice. The screen is opened from the Invoices for Store screen when clicking on an invoice row. The each trolley row in the list also shows the quantity of items to be delivered for each trolley as well as the number of items that have been delivered out of the total e.g. 5/20 delivered.
 
 **Details:** pressing and holding a selected Trolley row in the list, will display a context menu allowing the operator to click "Details". This will open the Trolley details screen presenting additional information about the Trolley.
 
