@@ -10,7 +10,7 @@ The following information needs to be captured during the QIP Inspection:
 
 * **Sample Items**: 
   - **Item Number**: two sample items of the given category (frozen/chill) need to selected from the invoice. These serve as sample items on which the operator is performing the temperature check. An item can be selected by clicking on the Item text box which will open a screen showing all the items of that category (frozen/chill) in the trolley. The operator can select any item by clicking on the row. After selecting the item, the app will return back to this QIP Inspection screen and populate the Item text box with the Item Number of the item selected.
-  - **Temperature**: after selecting the item, the operator is required to measure the temperature of the item with their own thermometer. Thereafter the temperature needs to be entered into the item's Temperature field.
+  - **Temperature**: after selecting the item, the operator is required to measure the temperature of the item with their own thermometer. The temperature needs to then be entered into the item's Temperature field.
   - **Accept**: based on the temperature recorded, the operator must indicate whether the item is accepted or rejected by the receiver. This can be done by selecting either the Accept or Reject radio button alongside the item that is being inspected.
 * **Category Status**: at the bottom of the screen the operator is required to indicate whether the receiver is accepting, rejecting or partially accepting the items of the category being inspected (frozen/chill). The following radio button options are available:
   - **Accept**: the option should only be selected if the receiver accepts all of the items of the given category (frozen/chill) on the invoice.
