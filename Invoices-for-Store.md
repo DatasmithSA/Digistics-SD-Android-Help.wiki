@@ -10,6 +10,6 @@ This screen allows for viewing Invoices for a selected Store. The screen is open
 
 ![](images/Screenshots/MainScreens/13_1_InvoiceForStore.png)
 
-Invoices for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a invoice has been updated the "Updated" column shows as "Info" to that indicate information has been updated on the record.
+Invoices for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a invoice has been updated the "Updated" column shows as "Info" to indicate that information has been updated on the record.
 
 ![](images/Screenshots/MainScreens/13_2_InvoiceForStoreSigned.png)
