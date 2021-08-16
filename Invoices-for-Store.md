@@ -12,4 +12,6 @@ This screen allows for viewing Invoices for a selected Store. The screen is open
 
 Invoices for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a invoice has been updated the "Updated" column shows as "Info" to indicate that information has been updated on the record.
 
+N.B. once all invoices for a store have been delivered (completed), the Complete button appears at the bottom of the screen. Clicking the Complete button will close this screen and go back to the previous Map for Trip screen allowing the operator to resume the turn-by-turn navigation.
+
 ![](images/Screenshots/MainScreens/13_2_InvoiceForStoreSigned.png)
