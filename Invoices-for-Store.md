@@ -4,7 +4,7 @@ This screen allows for viewing Invoices for a selected Store. The screen is open
 
 **Details:** pressing and holding a selected Invoice row in the list, will display a context menu allowing the operator to click "Details". This will open the Invoice details screen presenting additional information about the Invoice.
 
-**Delivery of Invoice**: the processing of delivering the items for a given invoice begins by clicking an invoice row from the list. This will open the Trolleys for Invoice screen showing all the trolleys that exist on that invoice.
+**Delivery of Invoice**: the process of delivering the items for a given invoice begins by clicking an invoice row from the list. This will open the Trolleys for Invoice screen showing all the trolleys that exist on that invoice.
 
 **Signature**: clicking the Signature button next for an Invoice will open the final Signature capturing process i.e. capturing the equipment returns receiver details and their signature. N.B. the signature button and therefore signature process can only be started after all items on the invoice have been flagged as delivered i.e. one cannot capture a signature before the delivery process has been completed.
 
