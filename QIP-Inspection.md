@@ -2,7 +2,9 @@
 
 This screen allows for the QIP inspection to be performed and information to be captured by he operator.
 
-When opening a trolley from the Trolleys for Invoice screen, the app checks whether the trolley contains frozen or chill items. If it does, it checks whether the QIP process for the category of items (frozen/chill) has been completed. If the QIP for that given category of items has not been completed, this QIP screen is opened allowing the operator to perform the QIP inspection before continuing with the delivery of the items i.e. before opening the Items for Trolley screen. The screenshot below shows the QIP Inspection screen for Chill items indicating that the operator opened a trolley containing chill items. The frozen QIP Inspection screen and process is exactly the same as for the chill if the operator were to open a trolley containing frozen items.
+When opening a trolley from the Trolleys for Invoice screen, the app checks whether the trolley contains frozen or chill items. If it does, it checks whether the QIP process for the category of items (frozen/chill) has been completed. If the QIP for that given category of items has not been completed, this QIP screen is opened allowing the operator to perform the QIP inspection before continuing with the delivery of the items i.e. before opening the Items for Trolley screen. QIP Inspection and process is exactly the same for both frozen and chill items. The only difference is in the title of the screen being shown and the items being worked with as sample during the inspection.
+
+_**N.B. since we do not know the order in which trolleys are being offloaded from the delivery vehicle, there may be cases where the operator prefers to postpone the QIP inspection when reaching another trolley, or perhaps at the end of the delivery process. For this reason, the operator is not forced into completing the QIP Inspection at this stage i.e. the operator can click the Save button to continue without entering any QIP details on this screen. In such a scenario, this screen will continue to be shown every time the operator opens another trolley of this category (frozen/chill) for as long as the QIP Inspection has not been completed. Once the QIP process for the category (chill/frozen) has been completed, the screen will no longer be shown. If the operator completed the delivery of all trolleys of the given category and has still not completed the QIP Inspection, then this screen will be shown before allowing the receiver's signature to be captured. At that stage, the operator will have no choice but to complete the QIP Inspection in order to continue with the signature capture **_
 
 The following information needs to be captured by the operator:
 
@@ -24,7 +26,7 @@ The screenshot below shows the item by category selection screen that is opened 
 
 ![](images/Screenshots/MainScreens/15_2_SelectQIPItemByCategory.png)
 
-The screenshot below shows the QIP Inspection screen after all field have been completed. In this case the all of the chill items for the invoice have been rejected. A reason is provided for the rejection too.
+The screenshot below shows the QIP Inspection screen after all field have been completed. In this case the all of the frozen items for the invoice have been rejected. In order to continue with the rejection, a reason is also provided.
 
 ![](images/Screenshots/MainScreens/15_3_QIPRejected.png)
 
