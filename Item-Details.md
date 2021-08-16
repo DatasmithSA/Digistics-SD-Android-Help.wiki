@@ -9,6 +9,7 @@ This screens allows the operator to view and edit the details of an item to indi
 
 ![](images/Screenshots/MainScreens/17_1_TrolleyItemDetails.png)
 
+The screenshot below shows the Reason Codes that can be selected for discrepancies. The reason codes that are available are managed on the server website.
 ![](images/Screenshots/MainScreens/17_2_TrolleyItemDetailsDiscrepancyReason-1.png)
 
 ![](images/Screenshots/MainScreens/17_3_TrolleyItemDetailsDiscrepancyReason-2.png)
