@@ -8,7 +8,7 @@ This screen allows for viewing trolleys for a selected Invoice. The screen is op
   - **Selecting for Trolley**: by clicking a trolley row from the list. This will open the Items for Trolley screen showing all the items that exist on that trolley.
   - **Scanning a Trolley Barcode**: a trolley can also be opened by scanning its barcode. The barcode scanner is started by clicking the QR Code icon in the top-left hand corner of the screen.
 
-  - **QIP Process**: when opening a trolley (starting the delivery process for the trolley), the app checks whether the trolley contains frozen or chill items. If it does, it checks whether the the QIP process for the category of items (frozen/chill) has been completed. If the QIP for that given category of items has not been completed, the QIP screen is opened allowing the operator to perform the QIP inspection before continuing with the delivery of the items i.e. before opening the Items for Trolley screen.
+  - **QIP Process**: when opening a trolley (starting the delivery process for the trolley), the app checks whether the trolley contains frozen or chill items. If it does, it checks whether the QIP process for the category of items (frozen/chill) has been completed. If the QIP for that given category of items has not been completed, the QIP screen is opened allowing the operator to perform the QIP inspection before continuing with the delivery of the items i.e. before opening the Items for Trolley screen.
 
 ![](images/Screenshots/MainScreens/14_1_TrolleysForInvoice.png)
 
