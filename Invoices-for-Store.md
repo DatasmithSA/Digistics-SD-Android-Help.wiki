@@ -9,3 +9,8 @@ This screen allows for viewing Invoices for a selected Store. The screen is open
 **Signature**: clicking the Signature button next for an Invoice will open the final Signature capturing process i.e. capturing the equipment returns receiver details and their signature. N.B. the signature button and therefore signature process can only be started after all items on the invoice have been flagged as delivered i.e. one cannot capture a signature before the delivery process has been completed.
 
 ![](images/Screenshots/MainScreens/13_1_InvoiceForStore.png)
+
+Invoices for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a invoice has been updated the "Updated" column shows as "Info" to that indicate information has been updated on the record.
+
+
+
