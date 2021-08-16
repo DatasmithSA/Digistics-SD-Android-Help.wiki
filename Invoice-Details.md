@@ -2,4 +2,4 @@
 
 This screen provides additional details about a Invoice.
 
-![](images/Screenshots/EntityDetailsScreens/02_StoreDetails.png)
+![](images/Screenshots/EntityDetailsScreens/03_InvoiceDetails.png)
