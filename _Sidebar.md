@@ -20,3 +20,4 @@
   - [Trolleys for Invoice](Trolleys-for-Invoice)
     - [Trolley Details](Trolley-Details)
   - [QIP Inspection](QIP-Inspection)
+  - [Items for Trolley](Items-for-Trolley)
