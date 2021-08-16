@@ -26,7 +26,7 @@ The screenshot below shows the item by category selection screen that is opened 
 
 ![](images/Screenshots/MainScreens/15_2_SelectQIPItemByCategory.png)
 
-The screenshot below shows the QIP Inspection screen after all field have been completed. In this case the all of the frozen items for the invoice have been rejected. In order to continue with the rejection, a reason is also provided.
+The screenshot below shows the QIP Inspection screen after all information been entered. In this case the all of the frozen items for the invoice have been rejected. In order to continue with the rejection, a reason is also provided. Keep in mind that frozen/chill QIP Inspection screens look exactly the same.
 
 ![](images/Screenshots/MainScreens/15_3_QIPRejected.png)
 
