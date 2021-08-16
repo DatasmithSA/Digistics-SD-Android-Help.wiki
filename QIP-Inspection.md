@@ -1,6 +1,6 @@
 ![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_96.png)
 
-This screen allows for the QIP inspection to be performed and information to be captured by he operator.
+This screen allows for the QIP inspection to be performed and and related information to be recorded.
 
 When opening a trolley from the Trolleys for Invoice screen, the app checks whether the trolley contains frozen or chill items. If it does, it checks whether the QIP process for the category of items (frozen/chill) has been completed. If the QIP for that given category of items has not been completed, this QIP screen is opened allowing the operator to perform the QIP inspection before continuing with the delivery of the items i.e. before opening the Items for Trolley screen. QIP Inspection and process is exactly the same for both frozen and chill items. The only difference is in the title of the screen being shown and the items being worked with as sample during the inspection.
 
