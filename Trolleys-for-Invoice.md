@@ -10,6 +10,10 @@ This screen allows for viewing trolleys for a selected Invoice. The screen is op
 
 ![](images/Screenshots/MainScreens/14_1_TrolleysForInvoice.png)
 
+![](images/Screenshots/MainScreens/14_2_ScanTrolleyBarcode.png)
+
 Trolleys for which the delivery has been completed will flagged as Delivered and those for which the invoices have been signed, will be flagged as signed. Whenever a record such as a trolley has been updated the "Updated" column shows as "Info" to indicate that information has been updated on the record.
+
+N.B. once all trolleys for an invoice have been delivered (completed), the Complete button appears at the bottom of the screen. Clicking the Complete button will start the signature capture process i.e. capturing the equipments return, receiver details and their signature.
 
 ![](images/Screenshots/MainScreens/14_3_TrolleysForInvoiceCompleted.png)
