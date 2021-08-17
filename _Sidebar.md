@@ -20,7 +20,7 @@
   - [Trolleys for Invoice](Trolleys-for-Invoice)
     - [Trolley Details](Trolley-Details)
   - [QIP Inspection](QIP-Inspection)
-  - [Item by Category Selection](Item-by-Category-Selection)
+    - [Item by Category Selection](Item-by-Category-Selection)
   - [Items for Trolley](Items-for-Trolley)
     - [Item Details](Item-Details)
     - [Item Discrepancy Confirmation](Item-Discrepancy-Confirmation)
