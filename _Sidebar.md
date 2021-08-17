@@ -22,3 +22,4 @@
   - [QIP Inspection](QIP-Inspection)
   - [Items for Trolley](Items-for-Trolley)
     - [Item Details](Item-Details)
+    - [Item Discrepancy Confirmation](Item-Discrepancy-Confirmation)
