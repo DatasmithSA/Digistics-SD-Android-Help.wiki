@@ -24,3 +24,4 @@
     - [Item Details](Item-Details)
     - [Item Discrepancy Confirmation](Item-Discrepancy-Confirmation)
     - [Item Picture](Item-Picture)
+  - [Invoice Status](Invoice-Status)
