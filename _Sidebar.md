@@ -25,3 +25,4 @@
     - [Item Discrepancy Confirmation](Item-Discrepancy-Confirmation)
     - [Item Picture](Item-Picture)
   - [Invoice Status](Invoice-Status)
+  - [Equipment Returns](Equipment-Returns)
