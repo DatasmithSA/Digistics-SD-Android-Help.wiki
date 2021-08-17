@@ -27,3 +27,4 @@
   - [Invoice Status](Invoice-Status)
   - [Equipment Returns](Equipment-Returns)
   - [Missing Items for Invoice](Missing-Items-for-Invoice)
+  - [Rejected Items for Invoice](Rejected-Items-for-Invoice)
