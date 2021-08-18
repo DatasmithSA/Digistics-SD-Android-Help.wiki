@@ -2,7 +2,7 @@
 
 This screen allows the operator to capture the receiver's details and their signature, as well as allowing the receiver to accept the disclaimer. N.B. the disclaimer message is entered and managed on the website.
 
-* **Accept**: the receiver is required to read the disclaimer and tick thee accept button before signing. The signature cannot be saved without the disclaimer being accepted.
+* **Accept**: the receiver is required to read the disclaimer and tick the accept button before signing. The signature cannot be saved without the disclaimer being accepted.
 * **Receiver**: the name of the person receiving the stock at the warehouse. This field must be provided in order to save the signature.
 * **Receiver Contact Number**: the phone number of the person receiving the stock. This field must be provided in order to save the signature.
 * **Signature**: the operator must hand over the device to the receiver and the receiver must sign in the white signature block.
