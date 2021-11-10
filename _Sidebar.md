@@ -1,6 +1,8 @@
 **Table of contents:**
 
 * [Home](Home)
+* [Site Phone Call](Site-Phone-Call)
+* [Help Browser](Help-Browser)
 * [About](About)
 * [Mobile Screens](Mobile-Screens)
   - [Main Menu](Main-Menu)
