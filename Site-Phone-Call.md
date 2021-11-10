@@ -4,7 +4,7 @@ This screen allows the operator (driver) to start a phone call between the devic
 
 * The operator must be logged in.
 * The operator must be linked to a site.
-* The site must phone a phone number set on the server.
+* The site must have a phone number set on the server.
 * The device (based on the serial number) must have a phone number set on the server.
 
 This screen display all the relevant information about the phone call that is about to be started i.e. current device, operator and site that is being used.
