@@ -24,3 +24,5 @@ This is the initial screen that the user is presented with. Depending on whether
   - **About**: opens the about help page with information about the Store Delivery Mobile App.
   - **Exit**: closes the Store Delivery Mobile App.
 
+![](images/Screenshots/MainScreens/01_1_MainMenuLoggedIn.png)
+
