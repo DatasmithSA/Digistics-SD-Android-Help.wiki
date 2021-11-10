@@ -13,6 +13,6 @@ This screen display all the relevant information about the phone call that is ab
 
 **N.B. any changes on the server to the device, operator, or site will be updated on this mobile screen after logging off and logging back in on the mobile app.**
 
-* ** Start Phone Call button:** upon clicking the Start Phone Call button at the bottom of the screen, the server will start a call between the driver on the assigned Device Phone Number and the Site Phone Number. The driver will thereafter need Wait for the phone to ring, answer the call and wait for the site personnel to answer on the other end.
+* **Start Phone Call button:** upon clicking the Start Phone Call button at the bottom of the screen, the server will start a call between the driver on the assigned Device Phone Number and the Site Phone Number. The driver will thereafter need Wait for the phone to ring, answer the call and wait for the site personnel to answer on the other end.
 
 ![](images/Screenshots/MainScreens/26_1-SitePhoneCall.png)
