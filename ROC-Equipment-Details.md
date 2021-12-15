@@ -10,3 +10,5 @@ This screen allows for capturing the details of a new ROC to be added to the inv
   - Wheels working
   - No external damage
 
+![](images/Screenshots/EntityDetailsScreens/05_EquipmentRocDetails.png)
+
