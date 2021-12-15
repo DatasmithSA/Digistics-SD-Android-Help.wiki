@@ -6,3 +6,4 @@ This screen allows for viewing ROC Equipment for a selected Invoice. The screen 
 
 **Complete:** once all ROCs have been captured and added to the current invoice, clicking the Complete button will navigate the user back to the Equipment Returns screen.
 
+![](images/Screenshots/MainScreens/27_EquipmentRocs.png)
