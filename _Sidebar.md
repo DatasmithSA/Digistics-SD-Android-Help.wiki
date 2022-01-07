@@ -31,6 +31,7 @@
   - [Equipment Returns](Equipment-Returns)
     - [ROC Equipment for Invoice](ROC-Equipment-for-Invoice)
     - [ROC Equipment Details](ROC-Equipment-Details)
+    - [ROC Equipment Picture](ROC-Equipment-Picture)
   - [Missing Items for Invoice](Missing-Items-for-Invoice)
   - [Rejected Items for Invoice](Rejected-Items-for-Invoice)
   - [Invoice Signature](Invoice-Signature)
