@@ -30,3 +30,7 @@ The screenshot below shows the QIP Inspection screen after all information been 
 
 ![](images/Screenshots/MainScreens/15_3_QIPRejected.png)
 
+Once the entire invoice has been delivered, the following screen will be presented requiring the operator to set the status of the entire invoice i.e. whether all items were delivered, rejected or partially accepted (some delivered, some rejected).
+
+![](images/Screenshots/MainScreens/28_EquipmentRocDetails.png)
+
