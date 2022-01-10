@@ -6,8 +6,8 @@ This screen is presented to the operator in order to take a picture of a ROC Equ
 * **Clear Picture**: the Clear Picture button can be used to clear the captured image thereby reseting this screen to its initial state allowing for another picture to be taken.
 * **Back**: clicking the Back button will take the operator back to the ROC Equipment Details screen.
 
-![](images/Screenshots/MainScreens/18_1_TrolleyItemPictureBlank.png)
+![](images/Screenshots/MainScreens/28-EquipmentRocPicture-Blank.png)
 
 Once the picture has been captured the app will go back to this ROC Equipment Picture screen showing the captured picture.
 
-![](images/Screenshots/MainScreens/18_2_TrolleyItemPicture.png)
+![](images/Screenshots/MainScreens/28-EquipmentRocPicture.png)
