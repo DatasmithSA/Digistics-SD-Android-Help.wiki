@@ -28,6 +28,7 @@
     - [Item Discrepancy Confirmation](Item-Discrepancy-Confirmation)
     - [Item Picture](Item-Picture)
   - [Invoice Status](Invoice-Status)
+  - [Equipment Deliveries](Equipment-Deliveries)
   - [Equipment Returns](Equipment-Returns)
     - [ROC Equipment for Invoice](ROC-Equipment-for-Invoice)
     - [ROC Equipment Details](ROC-Equipment-Details)
