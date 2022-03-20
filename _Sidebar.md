@@ -30,6 +30,7 @@
   - [Invoice Status](Invoice-Status)
   - [Equipment Deliveries](Equipment-Deliveries)
   - [Equipment Returns](Equipment-Returns)
+    - [Equipment Return Details](Equipment-Return-Details)
     - [ROC Equipment for Invoice](ROC-Equipment-for-Invoice)
     - [ROC Equipment Details](ROC-Equipment-Details)
     - [ROC Equipment Picture](ROC-Equipment-Picture)
