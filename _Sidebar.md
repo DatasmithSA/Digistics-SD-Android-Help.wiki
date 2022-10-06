@@ -18,6 +18,7 @@
     - [Store Details](Store-Details)
   - [Map for Trip](Map-for-Trip)
   - [Stock Take Equipment for Store](Stock-Take-Equipment-for-Store)
+    -[Stock Take Equipment Details](Stock-Take-Equipment-Details)
   - [Invoices for Store](Invoices-for-Store)
     - [Invoice Details](Invoice-Details)
   - [Trolleys for Invoice](Trolleys-for-Invoice)
