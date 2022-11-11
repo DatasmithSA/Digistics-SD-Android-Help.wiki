@@ -11,6 +11,7 @@
   - [Operator Profile](Operator-Profile)
   - [Settings](Settings)
   - [Device Info](Device-Info)
+  - [Device Errors](Device-Errors)
   - [Authorization](Authorization)
   - [Trips for Operator](Trips-for-Operator)
     - [Trip Details](Trip-Details)
