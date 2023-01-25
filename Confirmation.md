@@ -2,4 +2,4 @@
 
 This screen is presented to the operator if the application requires the operator to confirm something.
 
-![](images/Screenshots/MainScreens/19_1_ItemDetailsConfirmDiscrepancy.png)
+![](images/Screenshots/MainScreens/30_ConfirmationScreen.png)
