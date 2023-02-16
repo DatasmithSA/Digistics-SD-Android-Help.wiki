@@ -21,7 +21,7 @@
   - [Stock Take Equipment for Store](Stock-Take-Equipment-for-Store)
     - [Stock Take Equipment Details](Stock-Take-Equipment-Details)
     - [Stock Take ROC Equipment](Stock-Take-ROC-Equipment)
-    - [Stock Take ROC Equipment Details](Stock-Take ROC-Equipment-Details)
+    - [Stock Take ROC Equipment Details](Stock-Take-ROC-Equipment-Details)
   - [Invoices for Store](Invoices-for-Store)
     - [Invoice Details](Invoice-Details)
   - [Trolleys for Invoice](Trolleys-for-Invoice)
