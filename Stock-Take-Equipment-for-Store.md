@@ -1,6 +1,6 @@
 ![](images/Logos/digistics_logo_256.png) ![](images/Logos/white_truck_icon_96.png)
 
-This screen allows for viewing the list of equipment which have to be reviewed for a store by the operator. The complete button will not appear until all equipment has been reviewed.
+This screen allows for viewing the list of equipment which have to be reviewed for a store by the operator. To add information for selected equipment, operator will have to click on the equipment displayed on the list.
 
 ![](images/Screenshots/MainScreens/32_1_StockTakeForStore.png)
 
