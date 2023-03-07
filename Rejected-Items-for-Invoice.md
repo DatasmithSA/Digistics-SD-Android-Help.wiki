@@ -6,4 +6,4 @@ The purpose of this screen is to simply give the operator an opportunity to view
 
 * **Continue**: by clicking the Continue button the operator acknowledges the rejected items and the app goes on to the Invoice Signature capture screen.
 
-![](images/Screenshots/MainScreens/23_1_InvoiceRejectedItems.png)
+![](images/Screenshots/MainScreens/23_2_InvoiceRejectedItems.png)
