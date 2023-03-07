@@ -11,6 +11,7 @@ The following information needs to be captured during the QIP Inspection:
 * **Sample Items**: 
   - **Item Number**: two sample items of the given category (frozen/chill) need to selected from the invoice. These serve as sample items on which the operator is performing the temperature check. An item can be selected by clicking on the Item text box which will open a screen showing all the items of that category (frozen/chill) in the trolley. The operator can select any item by clicking on the row. After selecting the item, the app will return back to this QIP Inspection screen and populate the Item text box with the Item Number of the item selected.
   - **Temperature**: after selecting the item, the operator is required to measure the temperature of the item with their own thermometer. The temperature needs to then be entered into the item's Temperature field.
+  - **Negative**: checking this will ensure that the value entered on the 'Temperature' field will automatically be set to a negative value, and if not checked the value entered will automatically be set to positive.
   - **Accept/Reject**: based on the recorded temperature, the operator must indicate whether the item is accepted or rejected by the receiver. This can be done by selecting either the Accept or Reject radio button alongside the item that is being inspected. N.B. when selecting the Reject option, the item will have its Delivered Quantity set to 0 and the reason code set to Rejected.
 * **Category Status**: at the bottom of the screen the operator is required to indicate whether the receiver is accepting, rejecting or partially accepting all of the items of the given category being inspected (frozen/chill). The following radio button options are available:
   - **Accept**: the option should only be selected if the receiver accepts all of the items of the given category (frozen/chill) on the invoice.
@@ -20,7 +21,7 @@ The following information needs to be captured during the QIP Inspection:
 
 The screenshot below shows the QIP Inspection screen when opening a chill trolley on an invoice, requiring the operator to perform the QIP inspection for chill items on the invoice.
 
-![](images/Screenshots/MainScreens/15_1_QIPIncomplete.png)
+![](images/Screenshots/MainScreens/15_2_QIPIncomplete.png)
 
 The screenshot below shows the item by category selection screen that is opened when clicking the Item text box on the QIP Inspection screen. As mentioned above, this screen shows all of the chill items on the current trolley being worked on. The operator is required to select an item by clicking on its row in the list. After selecting the item, the app will return back to this QIP Inspection screen and populate the Item text box with the Item Number of the item selected.
 
@@ -28,5 +29,5 @@ The screenshot below shows the item by category selection screen that is opened 
 
 The screenshot below shows the QIP Inspection screen after all information been entered. In this case the all of the frozen items for the invoice have been rejected. In order to continue with the rejection, a reason is also provided. Keep in mind that frozen/chill QIP Inspection screens look exactly the same.
 
-![](images/Screenshots/MainScreens/15_3_QIPRejected.png)
+![](images/Screenshots/MainScreens/15_4_QIPRejected.png)
 
