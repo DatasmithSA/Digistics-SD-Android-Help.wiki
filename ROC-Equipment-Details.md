@@ -9,5 +9,5 @@ This screen allows for capturing the details of a new ROC for an invoice or edit
   - Wheels working
   - No external damage
 
-![](images/Screenshots/EntityDetailsScreens/33_5_DocsDetailsForEquipmentReturnsComplete.png)
+![](images/Screenshots/MainScreens/33_5_DocsDetailsForEquipmentReturnsComplete.png)
 
