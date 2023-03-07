@@ -6,4 +6,4 @@ This screen allows for viewing, adding, removing and editing ROCs on a Stock Tak
 
 **Complete:** once all ROCs have been captured and added to the current invoice, clicking the Complete button will navigate the user back to the Equipment Returns screen.
 
-![](images/Screenshots/MainScreens/27_EquipmentRocs.png)
+![](images/Screenshots/MainScreens/32_5_DocsForStockTake.png)
