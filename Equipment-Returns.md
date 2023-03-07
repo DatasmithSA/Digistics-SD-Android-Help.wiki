@@ -2,9 +2,6 @@
 
 It often happens that equipment is borrowed to the store and this equipment needs to be returned back to the site (warehouse). This screen requires the operator to enter the quantity of the equipment being returned to the site (warehouse) after the delivery. This screen is accessible once all items and trolleys have been marked as delivered and invoice status has been set. The screen is opened either automatically after the last trolley has been marked as delivered or when the operator clicks the Signature button on an invoice in the Invoices for Store screen.
 
-* **Supplied Crew Size**: the size of the crew (number of people) supplied by the customer at the store to help with loading and offloading equipment. This text field is blank when the screen opens and the user (driver) must provide a numeric value in order to continue.
-* **Equipment Quantities:** Dispatched quantity of each equipment shows the quantity that was dispatched from the warehouse onto the truck. Expected quantity shows the quantity that is expected to be collected (returned) from the store. Returned quantity is the quantity that needs to be captured by the driver to indicate the number of each equipment that its being returned from the store back to the site (warehouse).
-* **ROCs Open**: ROC equipment's returned quantity is the only one that cannot be captured by simply entering the quantity. Instead, the driver is required to click the "Open" button in order to scan each ROC and provide details about each one.
 * **Continue**: after entering the quantities of equipment being returned, the operator can click the Continue button which will take the app to the Missing Items for Invoice screen.
 
-![](images/Screenshots/MainScreens/21_1_EquipmentReturns.png)
+![](images/Screenshots/MainScreens/33_2_EquipmentReturns.png)
