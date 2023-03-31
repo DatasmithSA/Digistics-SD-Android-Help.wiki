@@ -6,4 +6,4 @@ The purpose of this screen is to simply give the operator an opportunity to view
 
 * **Continue**: by clicking the Continue button the operator acknowledges the missing items and the app goes on to thee Rejected Items for Invoice screen.
 
-![](images/Screenshots/MainScreens/22_2_InvoiceMissingItems.png)
+![](images/Screenshots/MainScreens/33_9_Issue-Items.png)
