@@ -20,5 +20,5 @@ The screenshot below shows the Invoice Signature screen after all information an
 
 The screenshot below shows the Invoice Signature screen after clicking the Upload button. The progress bars show the status for the upload process. Once the upload has completed the operator will be taken back to the Invoices for Store screen.
 
-![](images/Screenshots/MainScreens/24_3_InvoiceSignedUploading2.png)
+![](images/Screenshots/MainScreens/24_3_InvoiceSignedUploading.png)
 
