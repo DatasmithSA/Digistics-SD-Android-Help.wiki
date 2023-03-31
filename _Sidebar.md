@@ -42,6 +42,7 @@
     - [ROC Equipment Picture](ROC-Equipment-Picture)
   - [Missing Items for Invoice](Missing-Items-for-Invoice)
   - [Rejected Items for Invoice](Rejected-Items-for-Invoice)
+  - [Issue Items for Invoice](Issue-Items-for-Invoice)
   - [Driver Signature](Driver-Signature)
   - [Receiver Signature](Receiver-Signature)
   - [Confirmation](Confirmation)
