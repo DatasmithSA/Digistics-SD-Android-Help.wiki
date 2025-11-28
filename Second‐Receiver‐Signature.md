@@ -13,4 +13,4 @@ This screen allows the operator to capture the second (assistant) receiver's det
 
 The screenshot below shows the Invoice Signature screen after all information and signature has been captured.
 
-![](images/Screenshots/EntityDetailsScreens/Second-Receiver-Signature.png
+![](images/Screenshots/EntityDetailsScreens/Second-Receiver-Signature.png)
